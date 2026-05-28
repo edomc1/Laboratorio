@@ -1,0 +1,1115 @@
+{
+  "incumbent": 30,
+  "best_path": [
+    "A",
+    "C",
+    "E",
+    "D",
+    "B",
+    "A"
+  ],
+  "total_nodes": 21,
+  "nodes": [
+    {
+      "id": 0,
+      "path": [
+        "A"
+      ],
+      "path_str": "A",
+      "bound": 21,
+      "state": "expanded",
+      "level": 0,
+      "parent_id": null,
+      "children_ids": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          "inf",
+          8,
+          0,
+          6,
+          16
+        ],
+        [
+          6,
+          "inf",
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          0,
+          "inf",
+          13,
+          0
+        ],
+        [
+          8,
+          3,
+          14,
+          "inf",
+          0
+        ],
+        [
+          15,
+          6,
+          2,
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "path": [
+        "A",
+        "B"
+      ],
+      "path_str": "A->B",
+      "bound": 29,
+      "state": "expanded",
+      "level": 1,
+      "parent_id": 0,
+      "children_ids": [
+        8,
+        9,
+        10
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          13,
+          0
+        ],
+        [
+          8,
+          "inf",
+          14,
+          "inf",
+          0
+        ],
+        [
+          15,
+          "inf",
+          2,
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "path": [
+        "A",
+        "C"
+      ],
+      "path_str": "A->C",
+      "bound": 27,
+      "state": "expanded",
+      "level": 1,
+      "parent_id": 0,
+      "children_ids": [
+        5,
+        6,
+        7
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          0,
+          4
+        ],
+        [
+          "inf",
+          0,
+          "inf",
+          13,
+          0
+        ],
+        [
+          3,
+          3,
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          10,
+          6,
+          "inf",
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "path": [
+        "A",
+        "D"
+      ],
+      "path_str": "A->D",
+      "bound": 29,
+      "state": "expanded",
+      "level": 1,
+      "parent_id": 0,
+      "children_ids": [
+        11,
+        12,
+        13
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          6,
+          "inf",
+          0,
+          "inf",
+          5
+        ],
+        [
+          0,
+          0,
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          "inf",
+          3,
+          14,
+          "inf",
+          0
+        ],
+        [
+          13,
+          4,
+          0,
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "path": [
+        "A",
+        "E"
+      ],
+      "path_str": "A->E",
+      "bound": 40,
+      "state": "pruned_bound",
+      "level": 1,
+      "parent_id": 0,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          6,
+          "inf",
+          0,
+          1,
+          "inf"
+        ],
+        [
+          0,
+          0,
+          "inf",
+          13,
+          "inf"
+        ],
+        [
+          5,
+          0,
+          11,
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          6,
+          2,
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "path": [
+        "A",
+        "C",
+        "B"
+      ],
+      "path_str": "A->C->B",
+      "bound": 30,
+      "state": "expanded",
+      "level": 2,
+      "parent_id": 2,
+      "children_ids": [
+        16,
+        17
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          0,
+          4
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          7,
+          "inf",
+          "inf",
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "path": [
+        "A",
+        "C",
+        "D"
+      ],
+      "path_str": "A->C->D",
+      "bound": 46,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 2,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          4
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          3,
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          4,
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "path": [
+        "A",
+        "C",
+        "E"
+      ],
+      "path_str": "A->C->E",
+      "bound": 30,
+      "state": "expanded",
+      "level": 2,
+      "parent_id": 2,
+      "children_ids": [
+        18,
+        19
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          0,
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          6,
+          "inf",
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "path": [
+        "A",
+        "B",
+        "C"
+      ],
+      "path_str": "A->B->C",
+      "bound": 37,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 1,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          13,
+          0
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          7,
+          "inf",
+          "inf",
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "path": [
+        "A",
+        "B",
+        "D"
+      ],
+      "path_str": "A->B->D",
+      "bound": 32,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 1,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          "inf",
+          "inf",
+          14,
+          "inf",
+          0
+        ],
+        [
+          13,
+          "inf",
+          0,
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "path": [
+        "A",
+        "B",
+        "E"
+      ],
+      "path_str": "A->B->E",
+      "bound": 44,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 1,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          13,
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          4,
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          0,
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "path": [
+        "A",
+        "D",
+        "B"
+      ],
+      "path_str": "A->D->B",
+      "bound": 32,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 3,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          0,
+          "inf",
+          5
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          13,
+          "inf",
+          0,
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "path": [
+        "A",
+        "D",
+        "C"
+      ],
+      "path_str": "A->D->C",
+      "bound": 53,
+      "state": "pruned_bound",
+      "level": 2,
+      "parent_id": 3,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          "inf",
+          0,
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          8,
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "path": [
+        "A",
+        "D",
+        "E"
+      ],
+      "path_str": "A->D->E",
+      "bound": 29,
+      "state": "expanded",
+      "level": 2,
+      "parent_id": 3,
+      "children_ids": [
+        14,
+        15
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          6,
+          "inf",
+          0,
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          4,
+          0,
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "path": [
+        "A",
+        "D",
+        "E",
+        "B"
+      ],
+      "path_str": "A->D->E->B",
+      "bound": 33,
+      "state": "pruned_bound",
+      "level": 3,
+      "parent_id": 13,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          0,
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "path": [
+        "A",
+        "D",
+        "E",
+        "C"
+      ],
+      "path_str": "A->D->E->C",
+      "bound": 35,
+      "state": "pruned_bound",
+      "level": 3,
+      "parent_id": 13,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "path": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "path_str": "A->C->B->D",
+      "bound": 37,
+      "state": "pruned_bound",
+      "level": 3,
+      "parent_id": 5,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          0
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "path": [
+        "A",
+        "C",
+        "B",
+        "E"
+      ],
+      "path_str": "A->C->B->E",
+      "bound": 34,
+      "state": "pruned_bound",
+      "level": 3,
+      "parent_id": 5,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          0,
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "path": [
+        "A",
+        "C",
+        "E",
+        "B"
+      ],
+      "path_str": "A->C->E->B",
+      "bound": 36,
+      "state": "pruned_bound",
+      "level": 3,
+      "parent_id": 7,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          0,
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "path": [
+        "A",
+        "C",
+        "E",
+        "D"
+      ],
+      "path_str": "A->C->E->D",
+      "bound": 30,
+      "state": "expanded",
+      "level": 3,
+      "parent_id": 7,
+      "children_ids": [
+        20
+      ],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          0,
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          0,
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "path": [
+        "A",
+        "C",
+        "E",
+        "D",
+        "B"
+      ],
+      "path_str": "A->C->E->D->B",
+      "bound": 30,
+      "state": "solution",
+      "level": 4,
+      "parent_id": 19,
+      "children_ids": [],
+      "matrix": [
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ],
+        [
+          "inf",
+          "inf",
+          "inf",
+          "inf",
+          "inf"
+        ]
+      ]
+    }
+  ]
+}
